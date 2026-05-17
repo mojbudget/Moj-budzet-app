@@ -6,7 +6,40 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		788AA2BB2F891CB20055CF72 /* BudgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788AA2B02F891CB20055CF72 /* BudgetView.swift */; };
+		788AA2BC2F891CB20055CF72 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788AA2AB2F891CB20055CF72 /* AppStore.swift */; };
+		788AA2BD2F891CB20055CF72 /* OverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788AA2B32F891CB20055CF72 /* OverviewView.swift */; };
+		788AA2BE2F891CB20055CF72 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788AA2B52F891CB20055CF72 /* RootView.swift */; };
+		788AA2BF2F891CB20055CF72 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788AA2B22F891CB20055CF72 /* OnboardingView.swift */; };
+		788AA2C02F891CB20055CF72 /* QRScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788AA2B42F891CB20055CF72 /* QRScannerView.swift */; };
+		788AA2C12F891CB20055CF72 /* AICategorizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788AA2AA2F891CB20055CF72 /* AICategorizer.swift */; };
+		788AA2C22F891CB20055CF72 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788AA2A82F891CB20055CF72 /* Models.swift */; };
+		788AA2C32F891CB20055CF72 /* AddTransactionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788AA2AF2F891CB20055CF72 /* AddTransactionView.swift */; };
+		788AA2C42F891CB20055CF72 /* FiscalQRParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788AA2AD2F891CB20055CF72 /* FiscalQRParser.swift */; };
+		788AA2C52F891CB20055CF72 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788AA2B72F891CB20055CF72 /* SettingsView.swift */; };
+		788AA2C62F891CB20055CF72 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788AA2B12F891CB20055CF72 /* HistoryView.swift */; };
+		788AA2C72F891CB20055CF72 /* BudgetAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788AA2B92F891CB20055CF72 /* BudgetAppApp.swift */; };
+		788AA2C82F891CB20055CF72 /* SavingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788AA2B62F891CB20055CF72 /* SavingsView.swift */; };
+		788AA2C92F891CB20055CF72 /* BankConnector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 788AA2AC2F891CB20055CF72 /* BankConnector.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		788AA2A82F891CB20055CF72 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		788AA2AA2F891CB20055CF72 /* AICategorizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AICategorizer.swift; sourceTree = "<group>"; };
+		788AA2AB2F891CB20055CF72 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		788AA2AC2F891CB20055CF72 /* BankConnector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BankConnector.swift; sourceTree = "<group>"; };
+		788AA2AD2F891CB20055CF72 /* FiscalQRParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FiscalQRParser.swift; sourceTree = "<group>"; };
+		788AA2AF2F891CB20055CF72 /* AddTransactionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTransactionView.swift; sourceTree = "<group>"; };
+		788AA2B02F891CB20055CF72 /* BudgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetView.swift; sourceTree = "<group>"; };
+		788AA2B12F891CB20055CF72 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		788AA2B22F891CB20055CF72 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		788AA2B32F891CB20055CF72 /* OverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverviewView.swift; sourceTree = "<group>"; };
+		788AA2B42F891CB20055CF72 /* QRScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QRScannerView.swift; sourceTree = "<group>"; };
+		788AA2B52F891CB20055CF72 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		788AA2B62F891CB20055CF72 /* SavingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavingsView.swift; sourceTree = "<group>"; };
+		788AA2B72F891CB20055CF72 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		788AA2B92F891CB20055CF72 /* BudgetAppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetAppApp.swift; sourceTree = "<group>"; };
 		78BDA67B2F891B22005AC5A9 /* moj budzet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "moj budzet.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -29,11 +62,58 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		788AA2A92F891CB20055CF72 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				788AA2A82F891CB20055CF72 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		788AA2AE2F891CB20055CF72 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				788AA2AA2F891CB20055CF72 /* AICategorizer.swift */,
+				788AA2AB2F891CB20055CF72 /* AppStore.swift */,
+				788AA2AC2F891CB20055CF72 /* BankConnector.swift */,
+				788AA2AD2F891CB20055CF72 /* FiscalQRParser.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		788AA2B82F891CB20055CF72 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				788AA2AF2F891CB20055CF72 /* AddTransactionView.swift */,
+				788AA2B02F891CB20055CF72 /* BudgetView.swift */,
+				788AA2B12F891CB20055CF72 /* HistoryView.swift */,
+				788AA2B22F891CB20055CF72 /* OnboardingView.swift */,
+				788AA2B32F891CB20055CF72 /* OverviewView.swift */,
+				788AA2B42F891CB20055CF72 /* QRScannerView.swift */,
+				788AA2B52F891CB20055CF72 /* RootView.swift */,
+				788AA2B62F891CB20055CF72 /* SavingsView.swift */,
+				788AA2B72F891CB20055CF72 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		788AA2BA2F891CB20055CF72 /* BudgetApp */ = {
+			isa = PBXGroup;
+			children = (
+				788AA2A92F891CB20055CF72 /* Models */,
+				788AA2AE2F891CB20055CF72 /* Services */,
+				788AA2B82F891CB20055CF72 /* Views */,
+				788AA2B92F891CB20055CF72 /* BudgetAppApp.swift */,
+			);
+			path = BudgetApp;
+			sourceTree = "<group>";
+		};
 		78BDA6722F891B22005AC5A9 = {
 			isa = PBXGroup;
 			children = (
 				78BDA67D2F891B22005AC5A9 /* moj budzet */,
 				78BDA67C2F891B22005AC5A9 /* Products */,
+				788AA2BA2F891CB20055CF72 /* BudgetApp */,
 			);
 			sourceTree = "<group>";
 		};
@@ -119,6 +199,21 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				788AA2BB2F891CB20055CF72 /* BudgetView.swift in Sources */,
+				788AA2BC2F891CB20055CF72 /* AppStore.swift in Sources */,
+				788AA2BD2F891CB20055CF72 /* OverviewView.swift in Sources */,
+				788AA2BE2F891CB20055CF72 /* RootView.swift in Sources */,
+				788AA2BF2F891CB20055CF72 /* OnboardingView.swift in Sources */,
+				788AA2C02F891CB20055CF72 /* QRScannerView.swift in Sources */,
+				788AA2C12F891CB20055CF72 /* AICategorizer.swift in Sources */,
+				788AA2C22F891CB20055CF72 /* Models.swift in Sources */,
+				788AA2C32F891CB20055CF72 /* AddTransactionView.swift in Sources */,
+				788AA2C42F891CB20055CF72 /* FiscalQRParser.swift in Sources */,
+				788AA2C52F891CB20055CF72 /* SettingsView.swift in Sources */,
+				788AA2C62F891CB20055CF72 /* HistoryView.swift in Sources */,
+				788AA2C72F891CB20055CF72 /* BudgetAppApp.swift in Sources */,
+				788AA2C82F891CB20055CF72 /* SavingsView.swift in Sources */,
+				788AA2C92F891CB20055CF72 /* BankConnector.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
